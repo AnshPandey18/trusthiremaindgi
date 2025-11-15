@@ -44,3 +44,16 @@ next-env.d.ts
 Thumbs.db
 .DS_Store
 
+# Prisma
+node_modules/.prisma/
+node_modules/.cache/
+*.prisma
+prisma/migrations/
+
+# Large binary files
+*.node
+*.exe
+*.dll
+*.so
+*.dylib
+
